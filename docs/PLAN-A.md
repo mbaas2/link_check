@@ -199,15 +199,18 @@ docker/
 
 ## Implementation Phases
 
-### Phase 1: Minimal nginx Setup
+### Phase 1: Minimal nginx Setup ✓
+
+**Status**: Complete (commit 263c349)
 
 **Goal**: Get nginx serving a static site
 
 **Steps**:
-1. Create basic `nginx.Dockerfile`
-2. Create minimal `nginx.conf`
-3. Create `docker-compose.yml` with just nginx service
-4. Add test HTML file to verify serving works
+
+- [x] Create basic `nginx.Dockerfile`
+- [x] Create minimal `nginx.conf`
+- [x] Create `docker-compose.yml` with just nginx service
+- [x] Add test HTML file to verify serving works
 
 **Testing**:
 - Build nginx image
@@ -220,6 +223,12 @@ docker/
 - nginx starts without errors
 - Static HTML file accessible
 - Logs show successful requests
+
+**Implementation Notes**:
+
+- nginx.conf includes gzip compression, security headers, and optimised caching
+- Configurable port via NGINX_PORT environment variable
+- Comprehensive testing documentation in docker/TESTING.md
 
 ### Phase 2: Add Shared Volume
 

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Site - nginx Docker Setup</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        h1 {
+            color: #2c3e50;
+        }
+        .success {
+            background: #d4edda;
+            border: 1px solid #c3e6cb;
+            color: #155724;
+            padding: 12px;
+            border-radius: 4px;
+            margin: 20px 0;
+        }
+        code {
+            background: #f4f4f4;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+        }
+    </style>
+</head>
+<body>
+    <h1>nginx Docker Setup - Test Page</h1>
+
+    <div class="success">
+        <strong>Success!</strong> nginx is serving static files correctly.
+    </div>
+
+    <h2>Phase 1: Minimal nginx Setup</h2>
+    <p>This test page verifies that:</p>
+    <ul>
+        <li>nginx container builds successfully</li>
+        <li>nginx serves static HTML files</li>
+        <li>Custom nginx.conf is loaded</li>
+        <li>Port mapping works (accessible on localhost:8080)</li>
+    </ul>
+
+    <h2>Configuration</h2>
+    <p>The nginx server is configured to:</p>
+    <ul>
+        <li>Serve from <code>/usr/share/nginx/html</code></li>
+        <li>Support directory indexes</li>
+        <li>Enable gzip compression</li>
+        <li>Set appropriate cache headers</li>
+    </ul>
+
+    <h2>Next Steps</h2>
+    <p>After validating this phase:</p>
+    <ol>
+        <li>Add shared volume for site output</li>
+        <li>Create MkDocs builder service</li>
+        <li>Configure source mounting</li>
+        <li>Set up service dependencies</li>
+    </ol>
+</body>
+</html>
